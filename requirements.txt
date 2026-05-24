@@ -1,0 +1,4 @@
+behave==1.2.6
+requests==2.31.0
+selenium==4.18.1
+webdriver-manager==4.0.1
